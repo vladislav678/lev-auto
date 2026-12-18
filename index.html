@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оренда авто у Львові — Lev Auto | Мультимедіа</title>
+  <meta name="description" content="Оренда авто у Львові від Lev Auto. Подача в аеропорт і на вокзал, прозорі ціни від 1 доби, відсутність прихованих платежів та цілодобова підтримка. Замовляйте онлайн!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== ШАПКА САЙТУ ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">
+        <span class="logo__badge">L</span>
+        <span class="logo__text">Lev Auto</span>
+      </a>
+
+      <!-- Прапорець для перемикання бургер-меню (без JS) -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Відкрити або закрити меню">
+      
+      <!-- Іконка-бургер із трьох смужок -->
+      <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+        <span></span>
+      </label>
+
+      <!-- Навігація -->
+      <nav class="nav">
+        <ul class="menu">
+          <li class="menu__item"><a class="menu__link" href="#about">Про нас</a></li>
+          <li class="menu__item"><a class="menu__link" href="#cars">Авто</a></li>
+          <li class="menu__item"><a class="menu__link" href="#promo">Пропозиція</a></li>
+          <li class="menu__item"><a class="menu__link" href="#video-tour">Відеотур</a></li>
+          <li class="menu__item"><a class="menu__link" href="#tariffs">Тарифи</a></li>
+          <li class="menu__item"><a class="menu__link" href="#reviews">Відгуки</a></li>
+          <li class="menu__item"><a class="menu__link" href="#faq">FAQ</a></li>
+          <li class="menu__item"><a class="menu__link" href="#contacts">Контакти</a></li>
+        </ul>
+
+        <div class="nav__mobile-actions">
+          <div class="header__phone">
+            <span class="header__phone-icon">📞</span>
+            <span class="header__phone-number">+380 (32) 000-00-00</span>
+          </div>
+          <button class="btn btn--accent btn--wide" type="button">Забронювати</button>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__phone">
+          <span class="header__phone-icon">📞</span>
+          <span class="header__phone-number">+380 (32) 000-00-00</span>
+        </div>
+        <button class="btn btn--accent" type="button">Забронювати</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== ПЕРШИЙ ЕКРАН (HERO) ========== -->
+    <section class="hero" id="about">
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__text">
+            <span class="eyebrow eyebrow--accent">— ОРЕНДА АВТО У ЛЬВОВІ</span>
+            <h1 class="hero__title">Свобода руху починається <span class="text--accent">тут</span></h1>
+            <p class="hero__lead">Швидко, зручно та без прихованих платежів. Подача авто в аеропорт, на вокзал або за вашою адресою.</p>
+            
+            <ul class="hero__advantages">
+              <li class="hero__advantage">
+                <span class="hero__advantage-icon">✓</span>
+                <span class="hero__advantage-text">Безкоштовне скасування</span>
+              </li>
+              <li class="hero__advantage">
+                <span class="hero__advantage-icon">✓</span>
+                <span class="hero__advantage-text">Від 1 дня</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__photo-wrapper">
+              <img class="hero__photo" src="img/hero-car.jpg" alt="Білий спортивний автомобіль Porsche для швидкої та комфортної оренди у Львові" width="600" height="400">
+              <div class="rating-badge">
+                <span class="rating-badge__score">★ 4.9</span>
+                <span class="rating-badge__text">★★★★★ понад 500 відгуків</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Фільтр швидкого підбору авто -->
+        <div class="hero__search-card">
+          <form class="search-form" action="#cars" method="get">
+            <div class="search-form__field">
+              <label class="search-form__label" for="pickup-location">Місце отримання</label>
+              <input class="search-form__input" type="text" id="pickup-location" name="pickup-location" value="Львів, центр">
+            </div>
+
+            <div class="search-form__field">
+              <label class="search-form__label" for="pickup-date">Дата та час отримання</label>
+              <input class="search-form__input" type="text" id="pickup-date" name="pickup-date" placeholder="дд.мм.рррр --:--">
+            </div>
+
+            <div class="search-form__field">
+              <label class="search-form__label" for="return-date">Дата та час повернення</label>
+              <input class="search-form__input" type="text" id="return-date" name="return-date" placeholder="дд.мм.рррр --:--">
+            </div>
+
+            <div class="search-form__action">
+              <button class="btn btn--accent btn--wide" type="button">Підібрати авто →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ЧОМУ МИ (ADVANTAGES) ========== -->
+    <section class="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--accent">ЧОМУ МИ</span>
+          <h2 class="section-title">Подорожуйте спокійно — про решту подбаємо ми</h2>
+          <p class="section-subtitle">Чесний сервіс, надійні авто та людська підтримка на кожному кілометрі.</p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card">
+            <span class="feature-card__number">01</span>
+            <div class="feature-card__content">
+              <h3 class="feature-card__title">Без прихованих платежів</h3>
+              <p class="feature-card__text">Фінальна ціна відома одразу при оформленні без зайвих комісій.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__number">02</span>
+            <div class="feature-card__content">
+              <h3 class="feature-card__title">Страхування включене</h3>
+              <p class="feature-card__text">Базове покриття КАСКО та ОСЦПВ уже в кожному тарифі.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__number">03</span>
+            <div class="feature-card__content">
+              <h3 class="feature-card__title">Подача авто 24/7</h3>
+              <p class="feature-card__text">Доставка в аеропорт, на залізничний вокзал або за вашою адресою.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__number">04</span>
+            <div class="feature-card__content">
+              <h3 class="feature-card__title">Доглянуті авто</h3>
+              <p class="feature-card__text">Ідеально чисті салони, регулярний техогляд та повний бак пального.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__number">05</span>
+            <div class="feature-card__content">
+              <h3 class="feature-card__title">Оренда без застави</h3>
+              <p class="feature-card__text">Спеціальні умови з нульовою франшизою для вибраних моделей автопарку.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-card__number">06</span>
+            <div class="feature-card__content">
+              <h3 class="feature-card__title">Підтримка українською</h3>
+              <p class="feature-card__text">Живий менеджер на зв'язку у месенджерах і телефоном протягом усієї поїздки.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== НАШ АВТОПАРК (CATALOG) ========== -->
+    <section class="catalog" id="cars">
+      <div class="container">
+        <div class="catalog__top">
+          <div class="catalog__title-wrap">
+            <span class="eyebrow eyebrow--accent">НАШ АВТОПАРК</span>
+            <h2 class="section-title">Авто для кожної подорожі</h2>
+            <p class="section-subtitle">Від компактних міських моделей до просторих преміальних SUV.</p>
+          </div>
+          <span class="catalog__all-link">Усі автомобілі →</span>
+        </div>
+
+        <div class="catalog__filters">
+          <button class="filter-btn filter-btn--active" type="button">Усі авто</button>
+          <button class="filter-btn" type="button">Економ</button>
+          <button class="filter-btn" type="button">Комфорт</button>
+          <button class="filter-btn" type="button">Бізнес</button>
+          <button class="filter-btn" type="button">SUV</button>
+          <button class="filter-btn" type="button">Мінівен</button>
+        </div>
+
+        <div class="catalog__grid">
+          <!-- Картка 1: Skoda Octavia -->
+          <article class="car-card">
+            <div class="car-card__media">
+              <span class="car-card__badge">КОМФОРТ</span>
+              <button class="car-card__fav" type="button" aria-label="Додати в обране">♡</button>
+              <img class="car-card__img" src="img/skoda-octavia.jpg" alt="Сріблястий седан Skoda Octavia для міських поїздок" width="700" height="427" loading="lazy" decoding="async">
+            </div>
+            <div class="car-card__body">
+              <div class="car-card__header">
+                <h3 class="car-card__name">Skoda Octavia</h3>
+                <div class="car-card__price-wrap">
+                  <span class="car-card__price-label">від</span>
+                  <span class="car-card__price">1 100 ₴</span>
+                  <span class="car-card__price-period">/ доба</span>
+                </div>
+              </div>
+
+              <ul class="car-card__specs">
+                <li class="car-card__spec">👥 5 місць</li>
+                <li class="car-card__spec">⚙️ Автомат</li>
+                <li class="car-card__spec">⛽ Бензин</li>
+                <li class="car-card__spec">❄️ Кондиціонер</li>
+              </ul>
+
+              <div class="car-card__actions">
+                <button class="btn btn--accent" type="button">Забронювати</button>
+                <button class="btn btn--secondary" type="button">Детальніше</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Картка 2: Toyota Camry -->
+          <article class="car-card">
+            <div class="car-card__media">
+              <span class="car-card__badge">БІЗНЕС</span>
+              <button class="car-card__fav" type="button" aria-label="Додати в обране">♡</button>
+              <img class="car-card__img" src="img/toyota-camry.jpg" alt="Білий бізнес-седан Toyota Camry з гібридним двигуном" width="640" height="480" loading="lazy" decoding="async">
+            </div>
+            <div class="car-card__body">
+              <div class="car-card__header">
+                <h3 class="car-card__name">Toyota Camry</h3>
+                <div class="car-card__price-wrap">
+                  <span class="car-card__price-label">від</span>
+                  <span class="car-card__price">1 800 ₴</span>
+                  <span class="car-card__price-period">/ доба</span>
+                </div>
+              </div>
+
+              <ul class="car-card__specs">
+                <li class="car-card__spec">👥 5 місць</li>
+                <li class="car-card__spec">⚙️ Автомат</li>
+                <li class="car-card__spec">🌱 Гібрид</li>
+                <li class="car-card__spec">❄️ Клімат-контроль</li>
+              </ul>
+
+              <div class="car-card__actions">
+                <button class="btn btn--accent" type="button">Забронювати</button>
+                <button class="btn btn--secondary" type="button">Детальніше</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Картка 3: Hyundai Tucson -->
+          <article class="car-card">
+            <div class="car-card__media">
+              <span class="car-card__badge">SUV</span>
+              <button class="car-card__fav" type="button" aria-label="Додати в обране">♡</button>
+              <img class="car-card__img" src="img/hyundai-tucson.jpg" alt="Повнопривідний кросовер Hyundai Tucson білого кольору" width="400" height="225" loading="lazy" decoding="async">
+            </div>
+            <div class="car-card__body">
+              <div class="car-card__header">
+                <h3 class="car-card__name">Hyundai Tucson</h3>
+                <div class="car-card__price-wrap">
+                  <span class="car-card__price-label">від</span>
+                  <span class="car-card__price">1 650 ₴</span>
+                  <span class="car-card__price-period">/ доба</span>
+                </div>
+              </div>
+
+              <ul class="car-card__specs">
+                <li class="car-card__spec">👥 5 місць</li>
+                <li class="car-card__spec">⚙️ Автомат</li>
+                <li class="car-card__spec">⛽ Дизель</li>
+                <li class="car-card__spec">❄️ Кондиціонер</li>
+              </ul>
+
+              <div class="car-card__actions">
+                <button class="btn btn--accent" type="button">Забронювати</button>
+                <button class="btn btn--secondary" type="button">Детальніше</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ЛАБ 4: СЕКЦІЯ 1 — ФОНОВЕ ЗОБРАЖЕННЯ (PROMO) ========== -->
+    <section class="promo" id="promo">
+      <div class="container promo__inner">
+        <span class="eyebrow eyebrow--accent">СПЕЦІАЛЬНА ПРОПОЗИЦІЯ</span>
+        <h2 class="promo__title">Подорожуйте без обмежень Україною</h2>
+        <p class="promo__text">Знижка 15% на довгострокову оренду від 7 діб. Повний бак пального та безкоштовна доставка в межах Львова.</p>
+        <button class="btn btn--accent" type="button">Дізнатися більше</button>
+      </div>
+    </section>
+
+    <!-- ========== ЯК ЦЕ ПРАЦЮЄ (PROCESS) ========== -->
+    <section class="process">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <span class="eyebrow eyebrow--accent">ПРОСТО ТА ПРОЗОРО</span>
+          <h2 class="section-title section-title--light">Як це працює</h2>
+          <p class="section-subtitle section-subtitle--light">Чотири прості кроки від вибору авто до впевненого старту вашої мандрівки.</p>
+        </div>
+
+        <div class="process__steps">
+          <div class="process__step">
+            <span class="process__number">01</span>
+            <h3 class="process__title">Оберіть авто</h3>
+            <p class="process__desc">Підберіть потрібний клас та модель під ваш бюджет і маршрут.</p>
+          </div>
+
+          <div class="process__step">
+            <span class="process__number">02</span>
+            <h3 class="process__title">Забронюйте онлайн</h3>
+            <p class="process__desc">Заповніть контактні дані за кілька хвилин без дзвінків і черг.</p>
+          </div>
+
+          <div class="process__step">
+            <span class="process__number">03</span>
+            <h3 class="process__title">Отримайте ключі</h3>
+            <p class="process__desc">Заберіть автомобіль у призначеному пункті або замовте доставку.</p>
+          </div>
+
+          <div class="process__step">
+            <span class="process__number">04</span>
+            <h3 class="process__title">Повертайте без стресу</h3>
+            <p class="process__desc">Ми вчасно нагадаємо деталі повернення та швидко приймемо автомобіль.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ЛАБ 4: СЕКЦІЯ 2 — ФОНОВЕ ВІДЕО (HERO-VIDEO) ========== -->
+    <section class="hero-video" id="video-tour">
+      <!-- Фонове відео з обов'язковими атрибутами autoplay muted loop playsinline та постером -->
+      <video class="hero-video__media" src="video/car-drive.mp4" poster="img/video-poster.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+      <div class="container hero-video__inner">
+        <span class="eyebrow eyebrow--accent">АТМОСФЕРА ДРАЙВУ</span>
+        <h2 class="hero-video__title">Відчуйте комфорт кожної поїздки</h2>
+        <p class="hero-video__text">Сучасний автопарк, надійні системи безпеки та бездоганний стан кожного автомобіля.</p>
+        <button class="btn btn--accent" type="button">Дивитися автопарк</button>
+      </div>
+    </section>
+
+    <!-- ========== ТАРИФИ ТА УМОВИ (TARIFFS) ========== -->
+    <section class="tariffs" id="tariffs">
+      <div class="container">
+        <div class="tariffs__inner">
+          <div class="tariffs__info">
+            <span class="eyebrow eyebrow--accent">ВИГІДНО ДОВШЕ</span>
+            <h2 class="section-title">Прозорі тарифи без дрібного шрифту</h2>
+            <p class="section-subtitle">Що довша оренда — то вигідніша ціна. Страхування та цілодобова підтримка вже включені у вартість.</p>
+
+            <div class="tariffs__terms">
+              <h3 class="tariffs__terms-title">Основні умови оренди:</h3>
+              <ul class="tariffs__terms-list">
+                <li class="tariffs__terms-item">✓ Вік водія від 21 року, мінімальний стаж водіння — від 2 років</li>
+                <li class="tariffs__terms-item">✓ Депозит від 5 000 ₴ залежно від обраного класу автомобіля</li>
+                <li class="tariffs__terms-item">✓ Стандартний добовий ліміт пробігу — 250 км на добу</li>
+                <li class="tariffs__terms-item">✓ Можливість безкоштовного скасування за 24 години до початку</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tariffs__card">
+            <div class="tariffs__tabs">
+              <button class="tariffs__tab" type="button">1–3 доби</button>
+              <button class="tariffs__tab tariffs__tab--active" type="button">
+                <span>4–7 діб</span>
+                <span class="tariffs__tab-badge">Популярне</span>
+              </button>
+              <button class="tariffs__tab" type="button">8–30 діб</button>
+            </div>
+
+            <div class="tariffs__card-body">
+              <span class="tariffs__car-model">Skoda Octavia</span>
+              <div class="tariffs__price-box">
+                <span class="tariffs__price-main">980 ₴</span>
+                <span class="tariffs__price-period">/ доба</span>
+              </div>
+              <p class="tariffs__saving-text">Економія 840 ₴ за 7 діб</p>
+
+              <button class="btn btn--accent btn--wide" type="button">Обрати тариф</button>
+
+              <hr class="tariffs__divider">
+
+              <h4 class="tariffs__extras-title">Додаткові послуги:</h4>
+              <ul class="tariffs__extras-list">
+                <li class="tariffs__extras-item">
+                  <span class="tariffs__extras-name">Дитяче крісло</span>
+                  <span class="tariffs__extras-val">150 ₴ / доба</span>
+                </li>
+                <li class="tariffs__extras-item">
+                  <span class="tariffs__extras-name">GPS-навігатор</span>
+                  <span class="tariffs__extras-val">100 ₴ / доба</span>
+                </li>
+                <li class="tariffs__extras-item">
+                  <span class="tariffs__extras-name">Додатковий водій</span>
+                  <span class="tariffs__extras-val">200 ₴ / доба</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ЛАБ 6: Блок із трьох цінових пакетів -->
+        <div class="pricing-packages">
+          <h3 class="tariffs__table-title">Тарифні пакети оренди</h3>
+          <div class="pricing__grid">
+            <article class="plan">
+              <h3 class="plan__name">Економ</h3>
+              <p class="plan__price">1 100 <span>₴ / доба</span></p>
+              <ul class="plan__list">
+                <li>Авто класу Комфорт (Skoda Octavia)</li>
+                <li>Базове страхування ОСЦПВ</li>
+                <li>Добовий ліміт пробігу — 250 км</li>
+                <li>Цілодобова підтримка на дорозі</li>
+              </ul>
+              <a class="btn btn--ghost plan__btn" href="#contacts">Обрати Економ</a>
+            </article>
+
+            <article class="plan plan--featured">
+              <span class="plan__badge">Найпопулярніший</span>
+              <h3 class="plan__name">Оптимальний</h3>
+              <p class="plan__price">1 480 <span>₴ / доба</span></p>
+              <ul class="plan__list">
+                <li>Авто класу SUV (Hyundai Tucson)</li>
+                <li>Повне страхування КАСКО + ОСЦПВ</li>
+                <li>Безлімітний пробіг по Україні</li>
+                <li>Безкоштовна подача в аеропорт чи вокзал</li>
+                <li>Оренда без застави (нульова франшиза)</li>
+              </ul>
+              <a class="btn btn--accent plan__btn" href="#contacts">Обрати Оптимальний</a>
+            </article>
+
+            <article class="plan">
+              <h3 class="plan__name">Преміум Бізнес</h3>
+              <p class="plan__price">2 100 <span>₴ / доба</span></p>
+              <ul class="plan__list">
+                <li>Авто Бізнес або Електро (Camry / Tesla)</li>
+                <li>Повне покриття без обмежень</li>
+                <li>Дитяче крісло або GPS у подарунок</li>
+                <li>Персональний менеджер 24/7</li>
+              </ul>
+              <a class="btn btn--ghost plan__btn" href="#contacts">Обрати Преміум</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- ЛАБ 5: Таблиця порівняння тарифів -->
+        <div class="tariffs__table-block">
+          <h3 class="tariffs__table-title">Порівняння тарифів за класами авто</h3>
+          <div class="table-wrap">
+            <table class="price-table">
+              <caption>Тарифи на оренду авто у Львові, актуальні у 2026 році</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Клас / Модель</th>
+                  <th scope="col">1–3 доби</th>
+                  <th scope="col">4–7 діб</th>
+                  <th scope="col">8–30 діб</th>
+                  <th scope="col">Депозит</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Комфорт (Skoda Octavia)</th>
+                  <td>1 100 ₴/доба</td>
+                  <td>980 ₴/доба</td>
+                  <td>850 ₴/доба</td>
+                  <td>5 000 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">Комфорт (VW Passat)</th>
+                  <td>1 300 ₴/доба</td>
+                  <td>1 150 ₴/доба</td>
+                  <td>1 000 ₴/доба</td>
+                  <td>6 000 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">SUV (Renault Duster)</th>
+                  <td>1 250 ₴/доба</td>
+                  <td>1 100 ₴/доба</td>
+                  <td>950 ₴/доба</td>
+                  <td>6 000 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">SUV (Hyundai Tucson)</th>
+                  <td>1 650 ₴/доба</td>
+                  <td>1 480 ₴/доба</td>
+                  <td>1 300 ₴/доба</td>
+                  <td>8 000 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">Бізнес (Toyota Camry)</th>
+                  <td>1 800 ₴/доба</td>
+                  <td>1 600 ₴/доба</td>
+                  <td>1 400 ₴/доба</td>
+                  <td>10 000 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">Електро (Tesla Model 3)</th>
+                  <td>2 100 ₴/доба</td>
+                  <td>1 890 ₴/доба</td>
+                  <td>1 650 ₴/доба</td>
+                  <td>12 000 ₴</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ВІДГУКИ КЛІЄНТІВ (REVIEWS) ========== -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow--accent">НАМ ДОВІРЯЮТЬ</span>
+          <h2 class="section-title">Враження наших клієнтів</h2>
+          <p class="section-subtitle">Реальні відгуки водіїв, які вже скористалися прокатом авто у Львові.</p>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Все чітко: авто подали до вокзалу, чисте й з повним баком. Окрема подяка менеджеру за швидку та приємну комунікацію.»</p>
+            <div class="review-card__author">
+              <span class="review-card__avatar">О</span>
+              <div class="review-card__author-info">
+                <span class="review-card__author-name">Олена Коваль</span>
+                <span class="review-card__author-trip">Подорож у Карпати</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Жодних несподіваних доплат. Бронювання на сайті зайняло кілька хвилин, а саме авто відповідало усім характеристикам.»</p>
+            <div class="review-card__author">
+              <span class="review-card__avatar">А</span>
+              <div class="review-card__author-info">
+                <span class="review-card__author-name">Андрій Мельник</span>
+                <span class="review-card__author-trip">Робоча поїздка</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Орендували Tucson для сімейної мандрівки. Дитяче крісло вже чекало встановленим у салоні. Рекомендую друзям!»</p>
+            <div class="review-card__author">
+              <span class="review-card__avatar">М</span>
+              <div class="review-card__author-info">
+                <span class="review-card__author-name">Марія Бондар</span>
+                <span class="review-card__author-trip">Сімейні вихідні</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ЧАСТІ ЗАПИТАННЯ (FAQ) ========== -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="faq__inner">
+          <div class="faq__intro">
+            <span class="eyebrow eyebrow--accent">Є ПИТАННЯ?</span>
+            <h2 class="section-title">Відповідаємо просто</h2>
+            <p class="section-subtitle">Не знайшли потрібного? Зателефонуйте нам — радо допоможемо підібрати авто та розкажемо про всі деталі.</p>
+            <button class="btn btn--accent" type="button">Поставити запитання</button>
+          </div>
+
+          <div class="faq__list">
+            <div class="faq-item faq-item--open">
+              <h3 class="faq-item__question">Які документи потрібні для оренди?</h3>
+              <p class="faq-item__answer">Паспорт громадянина (або ID-картка), дійсне посвідчення водія та банківська картка для авторизації. Водію має бути від 21 року, а стаж за кермом — не менше 2 років.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-item__question">Чи можна виїжджати за межі Львівської області?</h3>
+              <p class="faq-item__answer">Так, ви можете вільно подорожувати всією територією України (за винятком тимчасово окупованих територій і зон активних бойових дій).</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-item__question">Як працює страхування під час оренди?</h3>
+              <p class="faq-item__answer">Кожне авто застраховане за програмами ОСЦПВ та КАСКО з обмеженою франшизою. Ви також можете оформити додаткове повне покриття без застави.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-item__question">Чи потрібен депозит при отриманні авто?</h3>
+              <p class="faq-item__answer">Так, стандартний гарантійний депозит блокується на вашій банківській картці та повертається одразу після повернення справного автомобіля.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-item__question">Як скасувати або змінити дату бронювання?</h3>
+              <p class="faq-item__answer">Скасування безкоштовне, якщо ви повідомляєте менеджера щонайменше за 24 години до початку оренди.</p>
+            </div>
+
+            <div class="faq-item">
+              <h3 class="faq-item__question">Чи можна забрати або повернути автомобіль уночі?</h3>
+              <p class="faq-item__answer">Так, служба видачі працює цілодобово за попередньою домовленістю при бронюванні.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== КОНТАКТИ ТА ФОРМА ЗАЯВКИ ========== -->
+    <section class="contacts" id="contacts">
+      <div class="container">
+        <div class="contacts__card">
+          <div class="contacts__info">
+            <span class="eyebrow eyebrow--accent">ЗАВІТАЙТЕ ДО НАС</span>
+            <h2 class="section-title section-title--light">Завжди поруч у Львові</h2>
+            <p class="contacts__desc">Звертайтеся з будь-яких питань або завітайте до нашого офісу в центрі міста.</p>
+
+            <ul class="contacts__list">
+              <li class="contacts__item">
+                <span class="contacts__icon">📍</span>
+                <div class="contacts__details">
+                  <span class="contacts__label">Адреса офісу:</span>
+                  <span class="contacts__value">м. Львів, вул. Городоцька, 00</span>
+                </div>
+              </li>
+              <li class="contacts__item">
+                <span class="contacts__icon">🕒</span>
+                <div class="contacts__details">
+                  <span class="contacts__label">Графік роботи:</span>
+                  <span class="contacts__value">Щодня 08:00–22:00</span>
+                </div>
+              </li>
+              <li class="contacts__item">
+                <span class="contacts__icon">📞</span>
+                <div class="contacts__details">
+                  <span class="contacts__label">Телефон:</span>
+                  <span class="contacts__value">+380 (32) 000-00-00</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contacts__messengers">
+              <button class="btn btn--secondary" type="button">Telegram</button>
+              <button class="btn btn--secondary" type="button">Viber</button>
+            </div>
+          </div>
+
+          <div class="contacts__form-card">
+            <h3 class="contacts__form-title">Бронювання та зворотний зв'язок</h3>
+            <p class="contacts__form-subtitle">Заповніть форму — менеджер зв'яжеться з вами протягом 10 хвилин.</p>
+
+            <form class="contact-form" action="https://formspree.io/f/levauto-demo" method="post">
+              <input type="hidden" name="_subject" value="Заявка на оренду авто Lev Auto">
+              <input class="form__honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <fieldset class="form__group">
+                <legend class="form__legend">Ваші контакти</legend>
+
+                <div class="form-group">
+                  <label class="form-label" for="user-name">Ваше ім'я</label>
+                  <input class="form-input" type="text" id="user-name" name="name" placeholder="Владислав" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="user-phone">Номер телефону</label>
+                  <input class="form-input" type="tel" id="user-phone" name="phone" placeholder="+380971234567" pattern="\+?[0-9]{10,13}" title="Введіть номер у форматі +380971234567" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="user-email">Електронна пошта</label>
+                  <input class="form-input" type="email" id="user-email" name="email" placeholder="name@example.com" required>
+                </div>
+              </fieldset>
+
+              <fieldset class="form__group">
+                <legend class="form__legend">Деталі оренди</legend>
+
+                <div class="form-group">
+                  <label class="form-label" for="rental-date">Бажана дата початку</label>
+                  <input class="form-input" type="date" id="rental-date" name="rental_date">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="car-class">Клас автомобіля</label>
+                  <select class="form-input" id="car-class" name="car_class">
+                    <option value="">Не має значення</option>
+                    <option value="comfort">Комфорт (Skoda Octavia / VW Passat)</option>
+                    <option value="suv">SUV (Hyundai Tucson / Renault Duster)</option>
+                    <option value="business">Бізнес (Toyota Camry)</option>
+                    <option value="electro">Електро (Tesla Model 3)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <span class="form-label">Зручний спосіб зв'язку</span>
+                  <div class="form__radios">
+                    <label class="form__radio-label" for="contact-call">
+                      <input type="radio" id="contact-call" name="contact_method" value="call" checked>
+                      <span>Подзвонити</span>
+                    </label>
+                    <label class="form__radio-label" for="contact-msg">
+                      <input type="radio" id="contact-msg" name="contact_method" value="messenger">
+                      <span>Написати в месенджер</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="user-message">Коментар до замовлення</label>
+                  <textarea class="form-textarea" id="user-message" name="message" rows="3" minlength="10" maxlength="500" placeholder="Наприклад: подача в аеропорт, потрібне дитяче крісло"></textarea>
+                </div>
+
+                <div class="form-group form-group--checkbox">
+                  <input class="form__checkbox" type="checkbox" id="agree" name="agree" required>
+                  <label class="form__checkbox-label" for="agree">Погоджуюсь на обробку персональних даних</label>
+                </div>
+              </fieldset>
+
+              <button class="btn btn--accent btn--wide form__submit" type="submit">Забронювати авто <span class="form__submit-arrow" aria-hidden="true">→</span></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== ПІДВАЛ САЙТУ (FOOTER) ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a class="logo" href="#">
+            <span class="logo__badge">L</span>
+            <span class="logo__text">Lev Auto</span>
+          </a>
+          <p class="footer__tagline">Lev Auto — сучасна оренда авто у Львові для ваших справ, зустрічей і незабутніх подорожей.</p>
+          <div class="footer__socials">
+            <span class="footer__social-link">in</span>
+            <span class="footer__social-link">f</span>
+            <span class="footer__social-link">ig</span>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Навігація</h4>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#cars">Каталог авто</a></li>
+            <li><a class="footer__link" href="#tariffs">Умови оренди</a></li>
+            <li><a class="footer__link" href="#tariffs">Ціни</a></li>
+            <li><a class="footer__link" href="#about">Про нас</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Клієнтам</h4>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#faq">Запитання та відповіді</a></li>
+            <li><a class="footer__link" href="#">Політика конфіденційності</a></li>
+            <li><a class="footer__link" href="#">Публічна оферта</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Контакти</h4>
+          <ul class="footer__list">
+            <li><span class="footer__text">+380 (32) 000-00-00</span></li>
+            <li><span class="footer__text">hello@levauto.ua</span></li>
+            <li class="footer__text">м. Львів, вул. Городоцька, 00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Lev Auto. Усі права захищені.</p>
+        <p class="footer__city">Зроблено з любов'ю у Львові</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

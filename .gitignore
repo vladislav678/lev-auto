@@ -1,0 +1,16 @@
+# Локальні звіти та робочі файли
+zvit_lab*.docx
+zvit_lab*.md
+chrome_tmp/
+*.zip
+~$*
+
+# Налаштування редакторів
+.vs/
+.vscode/
+.idea/
+
+# Системні файли
+.DS_Store
+Thumbs.db
+desktop.ini
